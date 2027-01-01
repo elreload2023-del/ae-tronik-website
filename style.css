@@ -1,79 +1,61 @@
- :root{--blue:#007AFF;--blue-dark:#0059c9;--ink:#14243a;--muted:#66758a;--line:#e7edf5;--soft:#f4f8ff;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1140px,calc(100% - 44px));margin:auto}
-.site-header{height:78px;background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(231,237,245,.8)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px}.brand-mark{height:42px;width:42px;border-radius:12px;background:linear-gradient(145deg,#4ca4ff,#0063df);display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px;box-shadow:0 7px 18px #007aff30}.brand-copy{display:flex;flex-direction:column;line-height:1.2}.brand-copy strong{font-size:16px;letter-spacing:-.4px}.brand-copy small{font-size:10px;color:#78869a;letter-spacing:.2px;margin-top:4px}.nav-links{display:flex;align-items:center;gap:27px;font-size:12px;font-weight:600;color:#4e5d71}.nav-links>a:not(.button):hover,.text-link:hover{color:var(--blue)}.button{display:inline-flex;align-items:center;justify-content:center;gap:15px;background:var(--blue);color:#fff;border-radius:9px;padding:14px 21px;font-size:13px;font-weight:700;box-shadow:0 8px 20px #007aff25;transition:.2s}.button:hover{background:var(--blue-dark);transform:translateY(-2px)}.button-small{padding:10px 15px;font-size:11px}.button-ghost{background:#fff;color:var(--blue);border:1px solid #d8e8ff;box-shadow:none}.button-white{background:#fff;color:var(--blue);box-shadow:none}.menu-toggle{display:none;border:0;background:none;font-size:25px;color:var(--ink)}
-.hero{background:linear-gradient(120deg,#f5f9ff 0%,#fff 55%,#edf5ff 100%);overflow:hidden;position:relative}.hero-grid{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;padding-top:50px;padding-bottom:55px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:1.35px;text-transform:uppercase}.dot{height:7px;width:7px;border-radius:50%;background:#1ab77b;box-shadow:0 0 0 4px #1ab77b18}.hero h1{font-size:clamp(42px,5.2vw,64px);line-height:1.12;letter-spacing:-3.2px;margin:22px 0 18px;font-weight:800}.hero h1 span,.section h2 span,.center-heading h2 span{color:var(--blue)}.lead{max-width:500px;color:var(--muted);font-size:15px;line-height:1.9}.hero-actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.hero-note{font-size:11px;color:#758398;margin-top:24px}.check{color:#13a879;font-weight:800;margin-right:6px}
-.hero-art{height:420px;position:relative;display:grid;place-items:center}.orb{position:absolute;border-radius:50%;filter:blur(1px)}.orb-one{width:330px;height:330px;background:linear-gradient(145deg,#d9eaff,#edf5ff);right:50px;top:42px}.orb-two{width:210px;height:210px;background:#dcecff;left:18px;bottom:4px;opacity:.7}.phone-card{position:relative;z-index:2;width:270px;min-height:340px;background:#fff;border:1px solid #e7effb;border-radius:25px;padding:23px;box-shadow:0 28px 70px #1b5da51c;transform:rotate(4deg)}.phone-top{display:flex;justify-content:space-between;font-weight:800;font-size:12px;color:var(--blue)}.signal{font-size:7px;color:#b5c5d8;letter-spacing:2px}.phone-greeting{font-size:10px;color:#8996a8;margin-top:28px}.phone-title{font-weight:800;font-size:20px;margin-top:2px}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}.mini-grid div{height:70px;border:1px solid #edf2f8;border-radius:12px;padding:10px;display:flex;flex-direction:column;justify-content:space-between}.mini-grid b{color:var(--blue);font-size:20px}.mini-grid small{font-size:9px;color:#68778b;font-weight:600}.phone-bar{height:8px;background:#edf3fb;border-radius:10px;margin-top:20px;overflow:hidden}.phone-bar span{display:block;width:72%;height:100%;background:linear-gradient(90deg,#007aff,#69b5ff);border-radius:10px}.phone-caption{display:block;color:#9aa7b7;font-size:8px;margin-top:10px}.float-chip{position:absolute;z-index:3;background:#fff;border:1px solid #eaf0f8;padding:11px 14px;border-radius:11px;font-size:10px;font-weight:700;box-shadow:0 12px 30px #174a8117}.float-chip span{color:#12ad7b;margin-right:7px}.chip-top{right:0;top:90px}.chip-bottom{left:0;bottom:55px}
-.trust-strip{border-top:1px solid #eaf0f7;border-bottom:1px solid #eaf0f7}.trust-inner{height:65px;display:flex;align-items:center;justify-content:center;gap:32px;color:#8b99aa;font-size:9px;font-weight:800;letter-spacing:1.1px}.trust-inner i{height:4px;width:4px;background:#b6c7db;border-radius:50%}.section{padding-top:100px;padding-bottom:100px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.section h2,.about-grid h2,.center-heading h2,.contact-card h2{font-size:clamp(30px,3.5vw,42px);line-height:1.2;letter-spacing:-1.8px;margin:13px 0}.section-heading>p{max-width:390px;color:var(--muted);font-size:13px;margin-bottom:5px}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.product-card{border:1px solid var(--line);border-radius:14px;padding:23px;display:flex;align-items:center;gap:15px;transition:.2s;background:#fff}.product-card:hover{border-color:#b9d8ff;box-shadow:0 12px 30px #1b5da50d;transform:translateY(-3px)}.product-icon{height:48px;width:48px;flex:none;border-radius:13px;background:#edf5ff;color:var(--blue);display:grid;place-items:center;font-size:23px;font-weight:700}.product-card h3{font-size:13px;margin:0 0 3px}.product-card p{font-size:10px;color:#8290a2;margin:0;line-height:1.5}
-.about-section{background:#f5f9ff;padding:85px 0}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}.about-visual{height:300px;border-radius:20px;background:linear-gradient(145deg,#168bff,#005bc9);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden}.about-visual:before,.about-visual:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:300px;height:300px}.about-visual:after{width:390px;height:390px}.about-logo{height:100px;width:100px;border-radius:24px;background:linear-gradient(145deg,#ffffff45,#ffffff18);border:1px solid #ffffff55;display:grid;place-items:center;font-weight:800;font-size:42px;z-index:1}.about-caption{text-align:center;font-weight:800;margin-top:15px;z-index:1}.about-caption small{font-size:10px;font-weight:500;opacity:.8}.about-grid p{font-size:13px;color:var(--muted);line-height:1.9}.text-link{display:inline-block;color:var(--blue);font-size:12px;font-weight:800;margin-top:12px}.text-link span{margin-left:8px}
-.center-heading{text-align:center;max-width:650px;margin:0 auto 40px}.center-heading p{color:var(--muted);font-size:13px}.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.benefit{border:1px solid var(--line);border-radius:14px;padding:27px}.benefit-icon{display:grid;place-items:center;width:43px;height:43px;border-radius:12px;background:#edf5ff;color:var(--blue);font-size:22px}.benefit h3{font-size:14px;margin:19px 0 7px}.benefit p{font-size:11px;color:var(--muted);margin:0;line-height:1.8}
-.contact-section{padding:0 0 90px}.contact-card{background:linear-gradient(115deg,#0069e8,#168bff);border-radius:19px;padding:45px 55px;display:flex;align-items:center;justify-content:space-between;gap:25px;color:#fff}.eyebrow.light{color:#cfe5ff}.contact-card h2{margin:10px 0}.contact-card p{color:#e1efff;font-size:12px;margin:0}.footer{border-top:1px solid var(--line);padding:35px 0 20px}.footer-main{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-main>p{font-size:11px;color:#8794a5}.footer-links{display:flex;gap:20px;font-size:11px;color:#65758a}.copyright{border-top:1px solid var(--line);margin-top:25px;padding-top:17px;font-size:10px;color:#98a4b2}
-@media(max-width:800px){.nav-links{display:none;position:absolute;top:77px;left:0;right:0;background:#fff;padding:20px 25px 25px;box-shadow:0 15px 25px #1234;flex-direction:column;align-items:stretch;gap:17px}.nav-links.open{display:flex}.menu-toggle{display:block}.hero-grid{grid-template-columns:1fr;padding-top:65px}.hero-art{height:350px}.hero h1{letter-spacing:-2px}.section-heading{display:block}.section-heading>p{margin-top:15px}.about-grid{grid-template-columns:1fr;gap:35px}.about-visual{max-width:450px;width:100%;margin:auto}.contact-card{padding:35px;display:block}.contact-card .button{margin-top:22px}.footer-main{flex-wrap:wrap}.footer-main>p{order:3;width:100%}}
-@media(max-width:560px){.container{width:calc(100% - 34px)}.hero-grid{gap:10px}.hero h1{font-size:43px}.hero-art{height:310px}.phone-card{transform:scale(.9) rotate(3deg)}.orb-one{right:0;width:270px;height:270px}.chip-top{right:-4px}.chip-bottom{left:-4px}.trust-inner{gap:12px;font-size:7px}.section{padding-top:70px;padding-bottom:70px}.product-grid,.benefit-grid{grid-template-columns:1fr 1fr;gap:10px}.product-card{padding:14px;display:block}.product-icon{margin-bottom:10px}.product-card h3{font-size:11px}.product-card p{font-size:9px}.benefit{padding:17px}.benefit h3{font-size:12px}.benefit p{font-size:10px}.about-section{padding:65px 0}.contact-section{padding-bottom:65px}.footer-links{width:100%;order:4}.footer-main{align-items:flex-start;flex-direction:column}.footer-main>p{order:initial;margin:0}}
 
-/* LOGO AE TRONIK */
-.brand-logo {
-  width: 48px;
-  height: 48px;
-  object-fit: contain;
-  display: block;
-  flex-shrink: 0;
-  border-radius: 10px;
-}
+/* =====================================
+   FINAL FIX LOGO AE TRONIK
+   ===================================== */
 
-.brand {
-  align-items: center;
-  gap: 10px;
-}
-
-@media (max-width: 560px) {
-  .brand-logo {
-    width: 42px;
-    height: 42px;
-  }
-}
-/* Perbaikan ukuran logo AE Tronik */
+/* Logo pada navbar */
 .site-header .brand-logo {
-    width: 48px !important;
-    height: 48px !important;
-    max-width: 48px !important;
-    max-height: 48px !important;
-    object-fit: contain !important;
-    display: block;
-    flex-shrink: 0;
-.about-visual {
-  display: flex !important;
-  align-items: center;
-  justify-content: center;
-  height: 300px;
-  overflow: visible !important;
-  background: transparent !important;
-  box-shadow: none !important;
+  width: 48px !important;
+  height: 48px !important;
+  max-width: 48px !important;
+  max-height: 48px !important;
+  object-fit: contain !important;
+  display: block !important;
+  flex-shrink: 0 !important;
 }
 
-.about-logo-image {
-  display: block !important;
-  width: 220px !important;
-  height: 220px !important;
-  max-width: 65% !important;
-  object-fit: contain !important;
-  border-radius: 20px;
-/* FINAL FIX LOGO TENTANG AE TRONIK */
-.about-section .about-grid .about-visual {
+/* Area logo Tentang AE Tronik */
+.about-visual {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
+  width: 100% !important;
   height: 300px !important;
-  overflow: visible !important;
+  min-height: 300px !important;
+  overflow: hidden !important;
   background: transparent !important;
-  border-radius: 0 !important;
   box-shadow: none !important;
+  border-radius: 20px;
 }
 
-.about-section .about-grid img.about-logo-image {
+/* Gambar logo utama */
+.about-visual .about-logo-image {
   display: block !important;
-  width: 200px !important;
-  height: auto !important;
-  max-width: 100% !important;
+  width: 150px !important;
+  height: 150px !important;
+  min-width: 150px !important;
+  min-height: 150px !important;
+  max-width: 150px !important;
+  max-height: 150px !important;
   object-fit: contain !important;
-  border-radius: 16px !important;
+  object-position: center !important;
+  border-radius: 16px;
+  margin: auto !important;
+}
+
+/* Tampilan mobile */
+@media (max-width: 560px) {
+  .about-visual {
+    height: 220px !important;
+    min-height: 220px !important;
+  }
+
+  .about-visual .about-logo-image {
+    width: 130px !important;
+    height: 130px !important;
+    min-width: 130px !important;
+    min-height: 130px !important;
+    max-width: 130px !important;
+    max-height: 130px !important;
+  }
 }

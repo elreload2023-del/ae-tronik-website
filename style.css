@@ -40,22 +40,21 @@
     object-fit: contain !important;
     display: block;
     flex-shrink: 0;
-/* LOGO TENTANG AE TRONIK */
 .about-visual {
   display: flex !important;
   align-items: center;
   justify-content: center;
   height: 300px;
+  overflow: visible !important;
   background: transparent !important;
-  border-radius: 0 !important;
   box-shadow: none !important;
 }
 
 .about-logo-image {
-  display: block;
-  width: 220px;
-  max-width: 65%;
-  height: auto;
-  object-fit: contain;
+  display: block !important;
+  width: 220px !important;
+  height: 220px !important;
+  max-width: 65% !important;
+  object-fit: contain !important;
   border-radius: 20px;
-}}
+}

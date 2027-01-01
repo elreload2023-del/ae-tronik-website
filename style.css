@@ -9,3 +9,25 @@
 .contact-section{padding:0 0 90px}.contact-card{background:linear-gradient(115deg,#0069e8,#168bff);border-radius:19px;padding:45px 55px;display:flex;align-items:center;justify-content:space-between;gap:25px;color:#fff}.eyebrow.light{color:#cfe5ff}.contact-card h2{margin:10px 0}.contact-card p{color:#e1efff;font-size:12px;margin:0}.footer{border-top:1px solid var(--line);padding:35px 0 20px}.footer-main{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-main>p{font-size:11px;color:#8794a5}.footer-links{display:flex;gap:20px;font-size:11px;color:#65758a}.copyright{border-top:1px solid var(--line);margin-top:25px;padding-top:17px;font-size:10px;color:#98a4b2}
 @media(max-width:800px){.nav-links{display:none;position:absolute;top:77px;left:0;right:0;background:#fff;padding:20px 25px 25px;box-shadow:0 15px 25px #1234;flex-direction:column;align-items:stretch;gap:17px}.nav-links.open{display:flex}.menu-toggle{display:block}.hero-grid{grid-template-columns:1fr;padding-top:65px}.hero-art{height:350px}.hero h1{letter-spacing:-2px}.section-heading{display:block}.section-heading>p{margin-top:15px}.about-grid{grid-template-columns:1fr;gap:35px}.about-visual{max-width:450px;width:100%;margin:auto}.contact-card{padding:35px;display:block}.contact-card .button{margin-top:22px}.footer-main{flex-wrap:wrap}.footer-main>p{order:3;width:100%}}
 @media(max-width:560px){.container{width:calc(100% - 34px)}.hero-grid{gap:10px}.hero h1{font-size:43px}.hero-art{height:310px}.phone-card{transform:scale(.9) rotate(3deg)}.orb-one{right:0;width:270px;height:270px}.chip-top{right:-4px}.chip-bottom{left:-4px}.trust-inner{gap:12px;font-size:7px}.section{padding-top:70px;padding-bottom:70px}.product-grid,.benefit-grid{grid-template-columns:1fr 1fr;gap:10px}.product-card{padding:14px;display:block}.product-icon{margin-bottom:10px}.product-card h3{font-size:11px}.product-card p{font-size:9px}.benefit{padding:17px}.benefit h3{font-size:12px}.benefit p{font-size:10px}.about-section{padding:65px 0}.contact-section{padding-bottom:65px}.footer-links{width:100%;order:4}.footer-main{align-items:flex-start;flex-direction:column}.footer-main>p{order:initial;margin:0}}
+
+/* LOGO AE TRONIK */
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+.brand {
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 560px) {
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+}
